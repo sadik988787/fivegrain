@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Grains | Fresh Flavors. Fresh Experience.</title>
+    <meta name="description" content="Welcome to Five Grains restaurant. Fresh ingredients, fresh flavors, and a warm, modern ambiance. Book your table today!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Five Grains</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Book a Table</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Five Grains</h1>
+                <p>Fresh Flavors. Fresh Experience.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn primary">View Menu</a>
+                    <a href="#booking" class="btn secondary">Book a Table</a>
+                </div>
+            </div>
+            <div class="hero-image-overlay"></div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="sub-title">Our Story</span>
+                        <h2>About Five Grains</h2>
+                        <p>At Five Grains, we believe that great food starts with the finest ingredients. Our kitchen is dedicated to bringing you fresh, vibrant flavors in every dish, served in a warm and modern setting that makes every meal a special occasion.</p>
+                        <p>Whether you're here for a quick lunch or a celebratory dinner, our team is committed to providing friendly service and high-quality meals that nourish both body and soul.</p>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-card">
+                            <i class="fas fa-leaf"></i>
+                            <h3>Fresh & delicious meals</h3>
+                            <p>Hand-picked ingredients from local sustainable farms.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-republican"></i>
+                            <h3>Warm, modern ambiance</h3>
+                            <p>A beautifully designed space for your dining comfort.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-smile"></i>
+                            <h3>Friendly service</h3>
+                            <p>Our dedicated staff is here to make your visit perfect.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Quality ingredients</h3>
+                            <p>Only the best grains, meats, and produce enter our kitchen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">A Visual Taste</span>
+                    <h2>Gallery Preview</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item dish-1"><span>Signature Salad</span></div>
+                    <div class="gallery-item interior-1"><span>Our Ambiance</span></div>
+                    <div class="gallery-item dish-2"><span>Hearty Mains</span></div>
+                    <div class="gallery-item dish-3"><span>Artisan Desserts</span></div>
+                    <div class="gallery-item interior-2"><span>Cozy Corners</span></div>
+                    <div class="gallery-item dish-4"><span>Fresh Juices</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Delicious Offerings</span>
+                    <h2>Our Menu</h2>
+                </div>
+                
+                <div class="menu-tabs">
+                    <button class="menu-tab-btn active" data-target="starters">Starters</button>
+                    <button class="menu-tab-btn" data-target="mains">Mains</button>
+                    <button class="menu-tab-btn" data-target="specialties">Specialties</button>
+                    <button class="menu-tab-btn" data-target="desserts">Desserts</button>
+                    <button class="menu-tab-btn" data-target="beverages">Beverages</button>
+                </div>
+
+                <div class="menu-content">
+                    <!-- Menu sections will be hidden/shown by JS -->
+                    <div class="menu-section active" id="starters">
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Truffle Arancini</h4>
+                                    <p>Crispy risotto balls with black truffle and parmesan.</p>
+                                    <span class="price">£8.50</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Burrata & Heirloom Tomato</h4>
+                                    <p>Creamy burrata, colorful tomatoes, and basil pesto.</p>
+                                    <span class="price">£10.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Other sections follow same pattern -->
+                    <div class="menu-section" id="mains">
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Five Grain Bowl</h4>
+                                    <p>Quinoa, farro, brown rice, roasted vegetables, and tahini dressing.</p>
+                                    <span class="price">£14.50</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Pan-Seared Salmon</h4>
+                                    <p>Fresh salmon with asparagus and citrus reduction.</p>
+                                    <span class="price">£18.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-cta">
+                    <a href="#booking" class="btn primary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-form-side">
+                        <div class="section-header">
+                            <span class="sub-title">Reservation</span>
+                            <h2>Book a Table</h2>
+                        </div>
+                        <form id="reservation-form">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Email (Optional)">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="date" id="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="time" id="time" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <select id="guests" required>
+                                    <option value="" disabled selected>Number of Guests</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5+">5+ People</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn primary full-width">Reserve Now</button>
+                        </form>
+                        <div class="whatsapp-booking">
+                            <p>Prefer WhatsApp?</p>
+                            <a href="https://wa.me/1234567890" target="_blank" class="btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> Book via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Contact Details</h2>
+                        <ul class="contact-list">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Grain Lane, Food City, UK</li>
+                            <li><i class="fas fa-phone"></i> +44 20 1234 5678</li>
+                            <li><i class="fas fa-envelope"></i> hello@fivegrains.com</li>
+                            <li><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 10:00 PM</li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <div class="map-placeholder">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2429.62312!2d-1.8904791!3d52.4862429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTLCsDI5JzEwLjUiTiAxwrA1Myc0NC42Ilc!5e0!3m2!1sen!2suk!4v1620000000000!5m2!1sen!2suk" 
+                                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Five Grains Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
